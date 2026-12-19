@@ -11,7 +11,7 @@
     --sub-text: #303030;
 
     /* --- fonts --- */
-    --font-serif: 'Cormorant Garmond', Georgia, serif;
+    --font-serif: 'DM Serif Text', serif;
     --font-sans: 'Montserrat', sans-serif;
 
     --font-bold: 700;
@@ -40,6 +40,37 @@ body {
     box-sizing: border-box;
     overflow-x: hidden;
     text-wrap: pretty;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DM Serif Text';
+  src: url('fonts/DMSerifText-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* -- temp -- */
+.prototype {
+    display: flex;
+    flex-direction: row;
+
+    width: 100%;
+    background-color: var(--white);
+    justify-content: center;
+
+    p {
+        color: var(--navy);
+        font-weight: var(--font-bold);
+        text-align: center;
+    }
 }
 
 /* -- NAVIGATION -- */
@@ -85,6 +116,46 @@ nav {
 
             &:hover {
                 color: var(--gold);
+            }  
+        }
+
+        .has-dropdown {
+            position: relative;
+
+            .dropdown {
+                position: absolute;
+                visibility: hidden;
+                list-style: none;
+
+                top: 100%;
+                left: -.75rem;
+                width: max-content;
+                margin: .5rem 0 0;
+                padding: .5rem;
+                border-radius: 0 0 20px 20px;
+                
+                background-color: var(--navy);
+
+                opacity: 0;
+
+                li {
+                    padding: 1rem .5rem;
+                    border-bottom: 2px solid var(--white);
+                }
+
+                &::before {
+                    content: "";
+                    position: absolute;
+                    inset: -.5rem 0 auto 0;
+                    height: .5rem;
+                }
+            }
+
+            &:hover .dropdown,
+            &:focus-within .dropdown {
+                opacity: 1;
+                visibility: visible;
+                transform: translateY(0);
             }
         }
 
@@ -492,82 +563,17 @@ nav {
 
 /* --- SERVICES --- */
 .services {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    display: flex;
+    flex-direction: column;
 
     color: var(--white);
-    background-color: var(--nav-height);
+    background-color: var(--navy);
 
     .service-description {
         display: flex;
-        flex-direction: column;
-        height: fit-content;
-        justify-content: center;        
-        box-sizing: border-box;
-                
-        width: 100%;
-        height: 100%;
-        padding: 20px;
-        gap: 10px;
 
-        .service-header {
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            width: fit-content;
-            
-            gap: 10px;
-
-            h1 {
-                margin: 0;
-                font-family: var(--font-serif);
-                font-size: 36px;
-            }
-        }
-
-        p {
-            margin: 0;
-            font-size: 18px;
-            font-weight: var(--font-semi-bold);
-            line-height: 1.85;
-        }
-
-        a {
-            text-align: center;
-            cursor: pointer;
-            text-decoration: none;
-
-            margin: 20px 0 0;
-            padding: 10px 30px;
-
-            border: 5px solid var(--gold);
-            color: var(--gold);
-            font-weight: var(--font-bold);
-            
-            transition: background .25s, color .25s;
-
-            &:hover {
-                background-color: var(--gold);
-                color: var(--navy);
-            }
-        }
     }
 
-    .resolution-image {
-        img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-    }
-
-    .advisory-image {
-        img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-    }
 }
 .services-mobile {
     display: none;

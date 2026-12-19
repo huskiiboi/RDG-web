@@ -1,3 +1,5 @@
+
+const siteRoot = new URL('../', document.currentScript.src);
 const stepData = {
     1: {
         title: "Investigation",
@@ -55,6 +57,5 @@ buttons.forEach(btn => {
 
         document.querySelector('.steps-content .text h1').textContent = stepData[step].title;
         document.querySelector('.steps-content .text p').innerHTML = stepData[step].body;
-        document.querySelector('.steps-content img').src = stepData[step].image;
-    });
+        document.querySelector('.steps-content img').src = new URL(stepData[step].image, siteRoot).href;    });
 });

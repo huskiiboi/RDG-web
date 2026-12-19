@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "installment-agreements",
+    "title": "Installment Agreements",
+    "paragraphs": [
+      "test.",
+      "test"
+    ]
+  },
+  {
+    "slug": "currently-non-collectable",
+    "title": "Currently Non-Collectable",
+    "paragraphs": [
+        "test.",
+        "test"
+    ]
+  },
+  {
+    "slug": "offer-in-compromise",
+    "title": "Offer in Compromise",
+    "paragraphs": [
+        "test.",
+        "test"
+    ]
+  },
+  {
+    "slug": "audit-representation",
+    "title": "Audit Representation",
+    "paragraphs": [
+        "test.",
+        "test"
+    ]
+  },
+  {
+    "slug": "penalty-abatement",
+    "title": "Penalty Abatement",
+    "paragraphs": [
+        "test.",
+        "test"
+    ]
+  }
+]

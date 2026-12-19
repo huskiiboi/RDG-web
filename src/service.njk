@@ -1,0 +1,18 @@
+---
+layout: base.njk
+pagination:
+  data: services
+  size: 1
+  alias: service
+permalink: "/services/{{ service.slug }}/"
+eleventyComputed:
+  title: "{{ service.title }}"
+---
+<section class="services">
+    <div class="service-description">
+        <h1>{{ service.title }}</h1>
+        {% for p in service.paragraphs %}
+        <p>{{ p }}</p>
+        {% endfor %}
+    </div>
+</section>
