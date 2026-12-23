@@ -431,7 +431,7 @@ nav {
             padding: 10px;
             border-bottom: 5px solid var(--gold);
             font-family: var(--font-serif);
-            font-size: 32px;
+            font-size: 36px;
             text-align: center;
         }
 
@@ -443,6 +443,7 @@ nav {
         }
         p {
             text-indent: 2em;
+            font-size: 20px;
             line-height: 1.6;
         }
 
@@ -535,7 +536,8 @@ nav {
         padding: 2rem 15rem;
 
         p {
-            text-indent: 2em;
+            font-size: 20px;
+            text-indent: 2rem;
             margin: 0;
             line-height: 1.6;
         }
@@ -669,6 +671,7 @@ nav {
             text-align: left;
             text-indent: 2rem;
             line-height: 1.6;
+            font-size: 20px;
         }
     }
 
@@ -1009,6 +1012,15 @@ footer {
     .about svg {
         display: none;
     }
+    .about .about-content h1 {
+        font-size: 32px;
+    }
+    .about .about-content h2 {
+        font-size: 16px;
+    }
+    .about .about-content p {
+        font-size: 16px;
+    }
 
     /* -- STEPS MOBILE -- */
 
@@ -1030,9 +1042,11 @@ footer {
     .meet-the-founder .founder-information .credentials img {
         height: 25px;
     }
-
     .meet-the-founder .mtf-content {
         padding: 1rem;
+    }
+    .meet-the-founder .mtf-content p {
+        font-size: 16px;
     }
 
     /* -- TESTIMONIALS MOBILE -- */
@@ -1057,6 +1071,7 @@ footer {
     }
     .services .service-description p {
         text-indent: 0;
+        font-size: 16px;
     }
     .services .service-title {
         font-size: 24px;
