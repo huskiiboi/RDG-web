@@ -2,41 +2,86 @@
   {
     "slug": "installment-agreements",
     "title": "Installment Agreements",
-    "paragraphs": [
-      "test.",
-      "test"
+    "sections": [
+      {
+        "heading": "",
+        "paragraph": "An installment agreement becomes useful in situations where a lump-sum payment isn’t possible. There are four main types of installment agreements:"
+      },
+      {
+        "heading": "Streamlined Installment Agreement",
+        "paragraph": "A streamlined installment agreement is available to taxpayers who meet certain balance and filing requirements. These agreements require minimal financial documentation and allow you to repay your tax debt through affordable monthly payments over a set period."
+      },
+      {
+        "heading": "Non-Streamlined Installment Agreement",
+        "paragraph": "A non-streamlined installment agreement is used when your tax balance exceeds IRS streamlined limits or your financial situation requires closer review. The IRS requires detailed financial documentation to determine what you can afford to pay, and payments are based on your income, expenses, and assets."
+      },
+      {
+        "heading": "Partial Payment Installment Agreement",
+        "paragraph": "A partial payment installment agreement allows you to make monthly payments that <b>do not fully pay off your tax debt</b> before the collection statute expires. Payments are based on financial hardship, and the IRS periodically reviews your situation to determine whether the agreement should continue."
+      },
+      {
+        "heading": "Guarenteed Installment Agreement",
+        "paragraph": "A guaranteed installment agreement applies to qualifying taxpayers with smaller balances who meet IRS criteria. The IRS must approve the agreement as long as the requirements are met, allowing repayment through predictable monthly payments without extensive financial review."
+      }
     ]
   },
   {
     "slug": "currently-non-collectable",
     "title": "Currently Non-Collectable",
-    "paragraphs": [
-        "test.",
-        "test"
+    "sections": [
+      {
+        "heading": "",
+        "paragraph": "<b>Currently Not Collectible (CNC)</b> status is one of the fastest ways to stop IRS collection activity for taxpayers experiencing financial hardship. When the IRS or state places your account in CNC status, collection efforts are paused—meaning <b>no wage garnishments, bank levies, or required payment plans</b> during that period.<br><br> If you owe back taxes, have received a notice of intent to levy, or are already facing wage garnishment, CNC status may provide immediate relief and breathing room."
+      },
+      {
+        "heading": "Who Qualifies for CNC Status?",
+        "paragraph": "The IRS may grant CNC status if paying your tax debt would prevent you from meeting basic living expenses. To determine eligibility, the IRS evaluates your <b>Total Positive Income (TPI)</b>—including wages, self-employment income, rental income, dividends, and other earnings—against national and local living expense standards for housing, utilities, transportation, healthcare, and basic necessities. If your income, after allowable expenses, leaves little or no <b>Net Disposable Income (NDI)</b>, you may qualify for Currently Not Collectible status."
+      },
+      {
+        "heading": "How Integrity Tax Defense Can Help",
+        "paragraph": "Integrity Tax Defense evaluates your financial situation, prepares and submits the required IRS financial disclosures, and communicates directly with the IRS to request Currently Not Collectible status on your behalf. We manage the process from start to finish—ensuring your case is presented accurately, your rights are protected, and collection activity is stopped as quickly as possible.<br> <b>Contact us today</b> to find out if Currently Non Collectible status is the right solution for your situation."
+      }
     ]
   },
   {
     "slug": "offer-in-compromise",
     "title": "Offer in Compromise",
-    "paragraphs": [
-        "test.",
-        "test"
+    "sections": [
+        {
+          "heading": "",
+          "paragraph": "An Offer in Compromise allows qualified taxpayers to settle their IRS tax debt for <b>less than the full amount owed</b> when paying the balance in full would create financial hardship. The IRS evaluates your income, expenses, assets, and overall ability to pay to determine whether the offer represents the most they can reasonably collect.<br><br> OICs are not available to everyone and require detailed financial documentation and careful preparation. When appropriate, an accepted Offer in Compromise can provide lasting relief and a clear path forward. At Integrity Tax Defense, we assess your eligibility, prepare a strong submission, and advocate on your behalf throughout the review process."
+        }
+    ]
+  },
+  {
+    "slug": "innocent-spouse-relief",
+    "title": "Innocent Spouse Relief",
+    "sections": [
+      {
+        "heading": "",
+        "paragraph": "When a married couple files a joint tax return, both spouses are generally held responsible for any tax owed—even if one spouse earned less income or was unaware of errors on the return. If your spouse or former spouse made mistakes, omitted income, or misrepresented information without your knowledge, the IRS may still pursue you for the full balance, including penalties and interest. In certain situations, you may qualify for <b>Innocent Spouse Relief</b>, which can protect you from being held responsible for tax liabilities that resulted from your spouse’s actions. This relief may apply even if you are divorced or no longer in contact with your former spouse. At Integrity Tax Defense, we carefully review your circumstances to determine whether you qualify for innocent spouse relief. If eligible, we prepare and submit the necessary documentation and advocate on your behalf with the IRS—working to protect your rights and pursue a fair resolution. If you believe you may qualify, we encourage you to schedule a consultation to explore your options and take the first step toward relief and peace of mind."
+      }
     ]
   },
   {
     "slug": "audit-representation",
     "title": "Audit Representation",
-    "paragraphs": [
-        "test.",
-        "test"
+    "sections": [
+      {
+        "heading": "",
+        "paragraph": "Receiving an IRS audit notice can feel overwhelming—even when you’ve filed accurately and on time. At Integrity Tax Defense, we understand how stressful an audit can be, and we’re here to advocate for you every step of the way. We represent clients in both <b>federal and state tax audits</b>, bringing experience, preparation, and clarity to a process that often feels intimidating. Most IRS audits are handled through correspondence rather than in person and having professional representation can make a meaningful difference in the outcome. Our team carefully reviews your records line by line, helps gather and organize the required documentation, and communicates directly with the taxing authorities on your behalf. You’ll work with an Enrolled Agent who remains with you throughout the entire process—protecting your rights and pursuing the most favorable resolution possible. With Integrity Tax Defense, you gain more than representation—you gain a trusted advocate focused on clarity, accuracy, and peace of mind."
+      }
+
     ]
   },
   {
     "slug": "penalty-abatement",
     "title": "Penalty Abatement",
-    "paragraphs": [
-        "test.",
-        "test"
+    "sections": [
+       {
+        "heading": "",
+        "paragraph": "If the Internal Revenue Service has assessed a penalty against you for failure to comply with tax rules, you’re not alone. Sometimes circumstances prevent you from meeting your obligations to the IRS despite your best efforts. If that is the case, it may be possible for you to reduce or eliminate your tax penalty by requesting an IRS penalty abatement. The IRS will consider your situation and, if it decides that you qualify, it may remove the tax penalty so that you are no longer responsible for paying it. "
+       }
     ]
   }
 ]
