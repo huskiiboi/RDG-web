@@ -430,9 +430,8 @@ nav {
             margin: 0 0 20px;
             padding: 10px;
             border-bottom: 5px solid var(--gold);
-            font-size: 24px;
             font-family: var(--font-serif);
-            font-size: 36px;
+            font-size: 32px;
             text-align: center;
         }
 
@@ -445,7 +444,6 @@ nav {
         p {
             text-indent: 2em;
             line-height: 1.6;
-            font-size: 20px;
         }
 
         .p-bold {
@@ -472,7 +470,7 @@ nav {
     box-sizing: border-box;
 
     width: 100%;
-    padding: 2rem;
+    padding: 1rem;
     padding-bottom: 0;
     color: var(--white);
 
@@ -540,7 +538,6 @@ nav {
             text-indent: 2em;
             margin: 0;
             line-height: 1.6;
-            font-size: 20px;
         }
     }
 }
@@ -613,7 +610,6 @@ nav {
             color: var(--black);
             font-family: var(--font-sans);
             font-weight: var(--font-semi-bold);
-            font-size: 20px;
             line-height: 1.6;
         }
 
@@ -801,7 +797,6 @@ nav {
             }
 
             p {
-                font-size: 16px;
                 font-weight: var(--font-semi-bold);
                 line-height: 1.85;
                 color: var(--sub-text)
@@ -1006,11 +1001,9 @@ footer {
         flex-direction: column;
         align-items: center;
         gap: 5px;
+        padding: 1.5rem;
     }
     .about .about-image {
-        width: 100%;
-    }
-    .about .about-content{
         width: 100%;
     }
     .about svg {
@@ -1061,6 +1054,15 @@ footer {
     /* -- SERVICES MOBILE -- */
     .services .service-description {
         width: 90%;
+    }
+    .services .service-description p {
+        text-indent: 0;
+    }
+    .services .service-title {
+        font-size: 24px;
+    }
+    .services .service-description h2 {
+        font-size: 20px;
     }
 
     /* -- POLICIES MOBILE -- */
