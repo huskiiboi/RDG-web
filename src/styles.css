@@ -612,6 +612,7 @@ nav {
             color: var(--black);
             font-family: var(--font-sans);
             font-weight: var(--font-semi-bold);
+            font-size: 20px;
             line-height: 1.6;
         }
 
@@ -1056,6 +1057,9 @@ footer {
     .testimonials .quote .name-and-rating {
         display: flex;
         flex-direction: column;
+    }
+    .testimonials .quote p {
+        font-size: 16px;
     }
 
     /* -- CONTACT US MOBILE -- */
