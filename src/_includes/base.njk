@@ -55,8 +55,9 @@
             <li class="has-dropdown">
                 <a href="/resolution/" role="button">Services </a>
                 <ul class="dropdown">
+                    <li class="general-service-button"><a href="/resolution/">Resolution</a></li>
                     {% for s in services %}
-                    <li{% if loop.last %} style="border: none;"{% endif %}><a href="/services/{{ s.slug }}/">{{ s.title }}</a></li>
+                    <li{% if loop.last %} style="border: none;"{% endif %}><a style="font-weight:var(--font-regular);" href="/services/{{ s.slug }}/">{{ s.title }}</a></li>
                     {% endfor %}
                 </ul>
             </li>
@@ -81,7 +82,7 @@
                 <details>
                     <summary>Services</summary>
                     <ul class="mobile-submenu">
-                        <li><a class="general-service-button" href="/resolution/">Resolution</a></li>
+                        <li><a class="general-service-button-mobile" href="/resolution/">Resolution</a></li>
                         {% for s in services %}
                             <li><a href="/services/{{ s.slug }}/">{{ s.title }}</a></li>
                         {% endfor %}

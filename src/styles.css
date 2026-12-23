@@ -105,13 +105,13 @@ nav {
         list-style: none;
         gap: 5rem;
 
-        font-weight: var(--font-bold);
 
         a {
             cursor: pointer;
             color: var(--white);
             text-decoration: none;
             font-size: 18px;
+            font-weight: var(--font-bold);
             transition: color .25s;
 
             &:hover {
@@ -135,12 +135,26 @@ nav {
                 border-radius: 0 0 20px 20px;
                 
                 background-color: var(--navy);
-
+                font-weight: var(--font-bold);
                 opacity: 0;
 
+                .general-service-button {
+                    margin: 0 0 0;
+                    text-align: center;
+                    cursor: pointer;
+                    text-decoration: none;
+
+                    border-bottom: 2.5px solid var(--gold);
+                    padding: 2px 0;
+                    
+                    transition: background .25s, color .25s;
+                }
+
                 li {
-                    padding: 1rem .5rem;
-                    border-bottom: 2px solid var(--white);
+                    padding: .5rem 0;
+                    a {
+                        font-size: 16px;
+                    }
                 }
 
                 &::before {
@@ -271,7 +285,7 @@ nav {
             font-weight: var(--font-regular);
         }
 
-        .general-service-button {
+        .general-service-button-mobile {
             margin: 0 0 0;
             text-align: center;
             cursor: pointer;
@@ -282,7 +296,6 @@ nav {
             font-weight: var(--font-bold);
             
             transition: background .25s, color .25s;
-
         }
     }
 
