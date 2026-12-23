@@ -648,8 +648,14 @@ nav {
     .service-title {
         display: flex;
         width: auto;
-        font-family: var(--font-serif);
-        margin: 0;
+        align-items: center;
+
+        h2 {
+            font-size: 12px;
+            white-space: nowrap;
+            margin: 0;
+            font-family: var(--font-serif);
+        }
     }
 
     .service-description {
@@ -667,6 +673,54 @@ nav {
             text-align: left;
             text-indent: 2rem;
             line-height: 1.6;
+        }
+    }
+
+}
+
+/* --- POLICIES --- */
+.policies {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+
+    color: var(--sub-text);
+    background-color: var(--white);
+    
+    .policy-title {
+        display: flex;
+        font-family: var(--font-serif);
+        margin: 0;
+        width: auto;
+    }
+
+    .policy-description {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: auto;
+
+        h2 {
+            width: min(100%, 700px);
+            margin: 1rem 0 0 0;
+            text-align: left;
+        }
+
+        p {
+            width: min(100%, 700px);
+            margin: .25rem;
+            text-align: left;
+            line-height: 1.6;
+        }
+    }
+    .effective {
+        width: auto;
+        margin: 1rem;
+
+        h2 {
+            font-weight: var(--font-bold);
+            font-size: 16px;
         }
     }
 
@@ -913,6 +967,7 @@ footer {
         display: flex;
         align-items: center;
         gap: .75rem;
+        list-style: none;
 
         a {
             color: var(--white);
@@ -1005,6 +1060,11 @@ footer {
 
     /* -- SERVICES MOBILE -- */
     .services .service-description {
+        width: 90%;
+    }
+
+    /* -- POLICIES MOBILE -- */
+    .policies .policy-description {
         width: 90%;
     }
 }

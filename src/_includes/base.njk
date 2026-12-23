@@ -57,7 +57,7 @@
                 <ul class="dropdown">
                     <li class="general-service-button"><a href="/resolution/">Resolution</a></li>
                     {% for s in services %}
-                    <li{% if loop.last %} style="border: none;"{% endif %}><a style="font-weight:var(--font-regular);" href="/services/{{ s.slug }}/">{{ s.title }}</a></li>
+                        <li{% if loop.last %} style="border: none;"{% endif %}><a style="font-weight:var(--font-regular);" href="/services/{{ s.slug }}/">{{ s.title }}</a></li>
                     {% endfor %}
                 </ul>
             </li>
@@ -114,12 +114,10 @@
             <rect x="105.75" y="10.5" width="1.5" height="105" fill="#C0A14A"/>
         </svg>
     <div class="links">
-        <a href="/privacy/">Privacy Policy</a>
-        <span class="footer-divider"></span>
-        <a href="/terms/">Terms of Use</a>
-        <span class="footer-divider"></span>
-        <a href="/communication/">Communication Policy</a>
-        <span class="footer-divider"></span>
+        {% for p in policies %}
+            <li><a href="/policies/{{ p.slug }}/">{{ p.title }}</a></li>
+        {% endfor %}
+
     </div>
 
     <p>

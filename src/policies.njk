@@ -1,0 +1,22 @@
+---
+layout: base.njk
+pagination:
+  data: policies
+  size: 1
+  alias: policy
+permalink: "/policies/{{ policy.slug }}/"
+eleventyComputed:
+  title: "{{ policies.title }}"
+---
+  <section class="policies">
+      <h1 class="policy-title">{{ policy.title }}</h1>
+      <div class="policy-description">
+        {% for content in policy.content %}
+          <h2>{{ content.heading }}</h2>
+          <p>{{ content.paragraph | safe }}</p>
+        {% endfor %}
+      </div>
+      <div class="effective">
+        <h2>Effective: {{policy.Effective}}</h2>
+      </div>
+  </section>
